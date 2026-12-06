@@ -1,853 +1,10 @@
 {
-  "generatedAt": "2026-12-04T06:47:38+00:00",
+  "generatedAt": "2026-12-06T16:38:53+00:00",
   "days": [
-    {
-      "date": "2026-12-04",
-      "label": "Friday",
-      "films": [
-        {
-          "displayTitle": "I See Buildings Fall Like Lightning",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "10:00",
-            "13:30",
-            "15:30",
-            "20:45"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6691822.TcsSection_3060731"
-        },
-        {
-          "displayTitle": "Angel's Egg",
-          "cinema": "Prince Charles Cinema",
-          "showtimes": [
-            "12:00"
-          ],
-          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628029"
-        },
-        {
-          "displayTitle": "100 Sunset",
-          "cinema": "ICA",
-          "showtimes": [
-            "12:10"
-          ],
-          "ticketUrl": "https://www.ica.art/films/100-sunset-q-a"
-        },
-        {
-          "displayTitle": "The Muppet Christmas Carol",
-          "cinema": "Prince Charles Cinema",
-          "showtimes": [
-            "12:15",
-            "17:30"
-          ],
-          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628033"
-        },
-        {
-          "displayTitle": "La Bola Negra",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "12:15"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6735598.TcsSection_638"
-        },
-        {
-          "displayTitle": "Filipinana",
-          "cinema": "BFI Southbank",
-          "showtimes": [
-            "12:30",
-            "18:05"
-          ],
-          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=B92EC0A9-AF49-4670-A35D-44CA86BA7650&BOparam::WScontent::loadArticle::context_id=C4773DE7-0771-4F16-8644-8452BE4480F6"
-        },
-        {
-          "displayTitle": "Josephine",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "12:30"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6735606.TcsSection_3060731"
-        },
-        {
-          "displayTitle": "Minotaur",
-          "cinema": "ICA",
-          "showtimes": [
-            "12:45"
-          ],
-          "ticketUrl": "https://www.ica.art/films/minotaur"
-        },
-        {
-          "displayTitle": "Eyes Wide Shut",
-          "cinema": "Prince Charles Cinema",
-          "showtimes": [
-            "14:00"
-          ],
-          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628030"
-        },
-        {
-          "displayTitle": "Raise the Red Lantern",
-          "cinema": "ICA",
-          "showtimes": [
-            "14:10"
-          ],
-          "ticketUrl": "https://www.ica.art/films/raise-the-red-lantern"
-        },
-        {
-          "displayTitle": "Boogie Nights",
-          "cinema": "Prince Charles Cinema",
-          "showtimes": [
-            "14:25"
-          ],
-          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628031"
-        },
-        {
-          "displayTitle": "I See Buildings Fall Like Lightning",
-          "cinema": "BFI Southbank",
-          "showtimes": [
-            "14:30",
-            "20:45"
-          ],
-          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=FD2CCE4E-390A-44B8-9256-059F70E66BC9&BOparam::WScontent::loadArticle::context_id=5D19A4DB-EB0A-44EE-9A1E-676B8BA8FEEB"
-        },
-        {
-          "displayTitle": "Minotaur",
-          "cinema": "BFI Southbank",
-          "showtimes": [
-            "14:40",
-            "20:20"
-          ],
-          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=22DBA8A8-6138-47B5-BCED-A13DC34E735A&BOparam::WScontent::loadArticle::context_id=345B040D-5F7B-45B8-9CA5-993F1CAC08FF"
-        },
-        {
-          "displayTitle": "Maverick - The Epic Adventures of David Lean",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "15:00"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6511404.TcsSection_3060731"
-        },
-        {
-          "displayTitle": "Magellan",
-          "cinema": "ICA",
-          "showtimes": [
-            "15:30"
-          ],
-          "ticketUrl": "https://www.ica.art/films/magellan"
-        },
-        {
-          "displayTitle": "The Innocents",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "15:45"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6457434.TcsSection_971"
-        },
-        {
-          "displayTitle": "UK PREMIERE Everything Else is Noise",
-          "cinema": "ICA",
-          "showtimes": [
-            "16:30"
-          ],
-          "ticketUrl": "https://www.ica.art/films/off-circuit-everything-else-is-noise"
-        },
-        {
-          "displayTitle": "Flowers of Shanghai + Taiwan night reception",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "17:30"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6269943.TcsSection_3060731"
-        },
-        {
-          "displayTitle": "Minotaur",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "17:50"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6735600.TcsSection_638"
-        },
-        {
-          "displayTitle": "I See Buildings Fall Like Lightning + Q&A with Clio Barnard and Keiran Goddard",
-          "cinema": "BFI Southbank",
-          "showtimes": [
-            "18:00"
-          ],
-          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=F551636E-276A-4133-BFEA-262AF9F15EF2&BOparam::WScontent::loadArticle::context_id=7344C0DA-37FE-4931-8290-DCB0210A1C92"
-        },
-        {
-          "displayTitle": "Home Alone",
-          "cinema": "Prince Charles Cinema",
-          "showtimes": [
-            "18:00"
-          ],
-          "ticketUrl": "https://princecharlescinema.com/film/13537438/home-alone"
-        },
-        {
-          "displayTitle": "The Emperor Waltz",
-          "cinema": "BFI Southbank",
-          "showtimes": [
-            "18:10"
-          ],
-          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=C5D88A21-3826-4DEC-BD5C-D45562C30A3E&BOparam::WScontent::loadArticle::context_id=08426B30-4637-45C3-B644-0B35BB45ECFD"
-        },
-        {
-          "displayTitle": "Naza",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "18:10"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6735602.TcsSection_971"
-        },
-        {
-          "displayTitle": "Amateur",
-          "cinema": "BFI Southbank",
-          "showtimes": [
-            "18:15"
-          ],
-          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=F53611B9-EC53-4D33-997E-1BA58011A3F1&BOparam::WScontent::loadArticle::context_id=066FBCBE-E433-4540-9D9B-68A6531C3D4F"
-        },
-        {
-          "displayTitle": "British Armenian Focus shorts",
-          "cinema": "ICA",
-          "showtimes": [
-            "18:30"
-          ],
-          "ticketUrl": "https://www.ica.art/films/armenian-ff-british-armenian-focus-shorts"
-        },
-        {
-          "displayTitle": "UK PREMIERE Mirage + Q&A",
-          "cinema": "ICA",
-          "showtimes": [
-            "18:30"
-          ],
-          "ticketUrl": "https://www.ica.art/films/off-circuit-mirage"
-        },
-        {
-          "displayTitle": "You Can See Everything",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "20:00"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6735604.TcsSection_971"
-        },
-        {
-          "displayTitle": "Stranger Than Paradise",
-          "cinema": "Close-Up Cinema",
-          "showtimes": [
-            "20:15"
-          ],
-          "ticketUrl": "https://www.ticketsource.com/close-up-cinema/e-rvdqjkq"
-        },
-        {
-          "displayTitle": "You Can See Everything",
-          "cinema": "ICA",
-          "showtimes": [
-            "20:20"
-          ],
-          "ticketUrl": "https://www.ica.art/films/you-can-see-everything"
-        },
-        {
-          "displayTitle": "Die Hard [is a Christmas Movie]",
-          "cinema": "Prince Charles Cinema",
-          "showtimes": [
-            "20:30"
-          ],
-          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628006"
-        },
-        {
-          "displayTitle": "Rosetta",
-          "cinema": "BFI Southbank",
-          "showtimes": [
-            "20:40"
-          ],
-          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=957DD1C2-A36B-4E8A-AD15-900A1A897059&BOparam::WScontent::loadArticle::context_id=2D4D61F7-105A-4CBD-9DB5-D61104F9F633"
-        },
-        {
-          "displayTitle": "UK PREMIERE Here, Elsewhere + Q&A",
-          "cinema": "ICA",
-          "showtimes": [
-            "20:45"
-          ],
-          "ticketUrl": "https://www.ica.art/films/armenian-ff-here-elsewhere-q-a"
-        },
-        {
-          "displayTitle": "Love Actually",
-          "cinema": "Prince Charles Cinema",
-          "showtimes": [
-            "20:45"
-          ],
-          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628026"
-        },
-        {
-          "displayTitle": "The Thing",
-          "cinema": "BFI Southbank",
-          "showtimes": [
-            "20:50"
-          ],
-          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=D328ACF4-503A-46EF-8534-7C4F3999BAC3&BOparam::WScontent::loadArticle::context_id=DE06B539-B874-46FA-BB9D-DA3D6009C092"
-        },
-        {
-          "displayTitle": "Fatherland",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "21:00"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6735608.TcsSection_3060731"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "label": "Saturday",
-      "films": [
-        {
-          "displayTitle": "AFSLab 2026",
-          "cinema": "ICA",
-          "showtimes": [
-            "10:00"
-          ],
-          "ticketUrl": "https://www.ica.art/films/armenian-ff-industry-lab"
-        },
-        {
-          "displayTitle": "Pinocchio (2019) (Subbed)",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "11:00"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6397065.TcsSection_3060731"
-        },
-        {
-          "displayTitle": "LIAF 2026: International Competition Programme 7: Animated Documentaries + Panel",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "11:30"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6375784.TcsSection_638"
-        },
-        {
-          "displayTitle": "The Muppet Christmas Carol",
-          "cinema": "BFI Southbank",
-          "showtimes": [
-            "12:00"
-          ],
-          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=ED77A66A-6F10-48C7-9C78-6E41E5C2BA0E&BOparam::WScontent::loadArticle::context_id=8DFF6439-B186-4AB1-BBBB-1915177C01EA"
-        },
-        {
-          "displayTitle": "Tokyo Godfathers",
-          "cinema": "Prince Charles Cinema",
-          "showtimes": [
-            "12:00"
-          ],
-          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628035"
-        },
-        {
-          "displayTitle": "Maverick - The Epic Adventures of David Lean",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "12:00"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6511406.TcsSection_971"
-        },
-        {
-          "displayTitle": "On Dangerous Ground",
-          "cinema": "BFI Southbank",
-          "showtimes": [
-            "12:10"
-          ],
-          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=16958E42-3E9A-4877-8664-83032C6DE7BB&BOparam::WScontent::loadArticle::context_id=C2CC563F-E206-437B-ABD5-834026839302"
-        },
-        {
-          "displayTitle": "Naza",
-          "cinema": "ICA",
-          "showtimes": [
-            "12:10"
-          ],
-          "ticketUrl": "https://www.ica.art/films/naza"
-        },
-        {
-          "displayTitle": "The Muppet Christmas Carol",
-          "cinema": "Prince Charles Cinema",
-          "showtimes": [
-            "12:15",
-            "14:30",
-            "17:30",
-            "20:30"
-          ],
-          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628036"
-        },
-        {
-          "displayTitle": "I See Buildings Fall Like Lightning",
-          "cinema": "BFI Southbank",
-          "showtimes": [
-            "12:20",
-            "15:10",
-            "18:10",
-            "20:45"
-          ],
-          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=FD2CCE4E-390A-44B8-9256-059F70E66BC9&BOparam::WScontent::loadArticle::context_id=6EE71875-9D45-4A7F-B75E-071D9CD8329D"
-        },
-        {
-          "displayTitle": "I See Buildings Fall Like Lightning",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "13:45",
-            "17:05",
-            "18:40"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6395554.TcsSection_3060731"
-        },
-        {
-          "displayTitle": "Greatest Hits",
-          "cinema": "ICA",
-          "showtimes": [
-            "14:00"
-          ],
-          "ticketUrl": "https://www.ica.art/films/pereda-greatest-hits"
-        },
-        {
-          "displayTitle": "UK PREMIERE Peaux de Vaches",
-          "cinema": "ICA",
-          "showtimes": [
-            "14:00"
-          ],
-          "ticketUrl": "https://www.ica.art/films/stevenin-peaux-de-vaches"
-        },
-        {
-          "displayTitle": "LIAF 2026: International Competition Programme 8 - Long Shorts",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "14:00"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6375793.TcsSection_638"
-        },
-        {
-          "displayTitle": "Wreath making with Bloomsbury Flowers",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "14:00"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6543629.TcsSection_3448696"
-        },
-        {
-          "displayTitle": "Minotaur",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "14:15"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6617287.TcsSection_971"
-        },
-        {
-          "displayTitle": "Minotaur",
-          "cinema": "BFI Southbank",
-          "showtimes": [
-            "14:45",
-            "17:45"
-          ],
-          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=22DBA8A8-6138-47B5-BCED-A13DC34E735A&BOparam::WScontent::loadArticle::context_id=FF87894F-86B0-4202-9802-8ACC38DF0CEC"
-        },
-        {
-          "displayTitle": "One, Two, Three + intro by Professor Noah Isenberg, editor of Billy Wilder on Assignment",
-          "cinema": "BFI Southbank",
-          "showtimes": [
-            "15:00"
-          ],
-          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=E80E2E70-698D-476D-9430-15F039C0A08C&BOparam::WScontent::loadArticle::context_id=730CF511-DF8A-474A-B483-3EF370FB5248"
-        },
-        {
-          "displayTitle": "The Goons at Rediffusion + intro by journalist and broadcaster Samira Ahmed",
-          "cinema": "BFI Southbank",
-          "showtimes": [
-            "15:15"
-          ],
-          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=7919A5FA-ECFA-4142-B639-8E890FB7E22E&BOparam::WScontent::loadArticle::context_id=424DDFAD-4D54-4628-8F39-E3A6272504B4"
-        },
-        {
-          "displayTitle": "The Nightmare Before Christmas",
-          "cinema": "Prince Charles Cinema",
-          "showtimes": [
-            "15:15"
-          ],
-          "ticketUrl": "https://princecharlescinema.com/film/13427190/the-nightmare-before-christmas"
-        },
-        {
-          "displayTitle": "A Taste of Golden Apricot + Q&A",
-          "cinema": "ICA",
-          "showtimes": [
-            "16:00"
-          ],
-          "ticketUrl": "https://www.ica.art/films/armenian-ff-a-taste-of-golden-apricot-q-a-online"
-        },
-        {
-          "displayTitle": "UK PREMIERE Everything Else is Noise",
-          "cinema": "ICA",
-          "showtimes": [
-            "16:00"
-          ],
-          "ticketUrl": "https://www.ica.art/films/off-circuit-everything-else-is-noise"
-        },
-        {
-          "displayTitle": "Effi o Blaenau",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "16:10"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6543309.TcsSection_3060731"
-        },
-        {
-          "displayTitle": "The Dull Ice Flower [UK Premiere]",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "16:30"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6263768.TcsSection_638"
-        },
-        {
-          "displayTitle": "The Holiday",
-          "cinema": "Prince Charles Cinema",
-          "showtimes": [
-            "17:10"
-          ],
-          "ticketUrl": "https://princecharlescinema.com/film/3811287/the-holiday"
-        },
-        {
-          "displayTitle": "The Legend of the Holy Drinker",
-          "cinema": "BFI Southbank",
-          "showtimes": [
-            "17:50"
-          ],
-          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=1171D4E8-E377-4C8C-BD1A-DD4B99B99954&BOparam::WScontent::loadArticle::context_id=D542A1C0-8B6A-4113-9CAA-A098C8D452F2"
-        },
-        {
-          "displayTitle": "Sabrina + intro by Professor Noah Isenberg, editor of Billy Wilder on Assignment",
-          "cinema": "BFI Southbank",
-          "showtimes": [
-            "18:00"
-          ],
-          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=7B1F57D3-B047-42A8-9DFB-FA4F84927018&BOparam::WScontent::loadArticle::context_id=A4784223-0C68-4757-8CA6-33DD58087B71"
-        },
-        {
-          "displayTitle": "Film ist. 1-6",
-          "cinema": "Close-Up Cinema",
-          "showtimes": [
-            "18:00"
-          ],
-          "ticketUrl": "https://www.ticketsource.com/close-up-cinema/t-xdzjrjr"
-        },
-        {
-          "displayTitle": "UK PREMIERE Outliving Shakespeare + Q&A",
-          "cinema": "ICA",
-          "showtimes": [
-            "18:00"
-          ],
-          "ticketUrl": "https://www.ica.art/films/armenian-ff-inna-sahakyan-special-outliving-shakespeare-q-a"
-        },
-        {
-          "displayTitle": "UK PREMIERE Mirage + Q&A",
-          "cinema": "ICA",
-          "showtimes": [
-            "18:30"
-          ],
-          "ticketUrl": "https://www.ica.art/films/off-circuit-mirage"
-        },
-        {
-          "displayTitle": "Secret Sunshine + Q&A with Lee Chang-dong",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "19:00"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6709138.TcsSection_3060731"
-        },
-        {
-          "displayTitle": "You Can See Everything",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "19:30"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6735631.TcsSection_971"
-        },
-        {
-          "displayTitle": "Yi Yi",
-          "cinema": "Close-Up Cinema",
-          "showtimes": [
-            "20:00"
-          ],
-          "ticketUrl": "https://www.ticketsource.com/close-up-cinema/e-zxyjgaa"
-        },
-        {
-          "displayTitle": "Magellan",
-          "cinema": "ICA",
-          "showtimes": [
-            "20:00"
-          ],
-          "ticketUrl": "https://www.ica.art/films/magellan"
-        },
-        {
-          "displayTitle": "GP Surgery presents 'Flicker & Flash' experimental shorts",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "20:00"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6697286.TcsSection_3067646"
-        },
-        {
-          "displayTitle": "Love Actually",
-          "cinema": "Prince Charles Cinema",
-          "showtimes": [
-            "20:10"
-          ],
-          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628027"
-        },
-        {
-          "displayTitle": "Ken Russell\u2019s The Devils",
-          "cinema": "BFI Southbank",
-          "showtimes": [
-            "20:30"
-          ],
-          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=F47D6B06-93F7-4022-82B6-330619510A56&BOparam::WScontent::loadArticle::context_id=784E4415-A563-41A4-8933-273041F0FA03"
-        },
-        {
-          "displayTitle": "Bingham Bryant Shorts Programme + Q&A",
-          "cinema": "ICA",
-          "showtimes": [
-            "20:30"
-          ],
-          "ticketUrl": "https://www.ica.art/films/bingham-bryant-shorts"
-        },
-        {
-          "displayTitle": "Rosa Luxemburg",
-          "cinema": "BFI Southbank",
-          "showtimes": [
-            "20:35"
-          ],
-          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=F8BB096F-A291-44EA-B611-6C2FB32DCAAA&BOparam::WScontent::loadArticle::context_id=5546DE8F-014A-44C6-AF95-CF83205C267A"
-        },
-        {
-          "displayTitle": "McCabe & Mrs. Miller",
-          "cinema": "BFI Southbank",
-          "showtimes": [
-            "20:40"
-          ],
-          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=FBC62B4A-F25E-43A1-8940-39B8A690488F&BOparam::WScontent::loadArticle::context_id=F085DB7D-3594-4585-ADCC-8515759E5FD6"
-        },
-        {
-          "displayTitle": "Wild Horse Nine",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "21:00"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6735633.TcsSection_638"
-        },
-        {
-          "displayTitle": "The Lord of the Rings Trilogy [Theatrical Editions]",
-          "cinema": "Prince Charles Cinema",
-          "showtimes": [
-            "23:30"
-          ],
-          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31627837"
-        },
-        {
-          "displayTitle": "Mystery Movie Marathon",
-          "cinema": "Prince Charles Cinema",
-          "showtimes": [
-            "23:45"
-          ],
-          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628542"
-        }
-      ]
-    },
     {
       "date": "2026-12-06",
       "label": "Sunday",
       "films": [
-        {
-          "displayTitle": "Pinocchio (2019) (Subbed)",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "11:00"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6397073.TcsSection_3060731"
-        },
-        {
-          "displayTitle": "I See Buildings Fall Like Lightning",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "11:30",
-            "17:15",
-            "20:00"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6401152.TcsSection_638"
-        },
-        {
-          "displayTitle": "Home Alone",
-          "cinema": "Prince Charles Cinema",
-          "showtimes": [
-            "11:45"
-          ],
-          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628039"
-        },
-        {
-          "displayTitle": "Frozen",
-          "cinema": "BFI Southbank",
-          "showtimes": [
-            "12:00"
-          ],
-          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=8A5804A1-6A36-44C8-8015-4E3A46B00826&BOparam::WScontent::loadArticle::context_id=F4731833-336E-46E7-961C-442E7638CB77"
-        },
-        {
-          "displayTitle": "Armenian Film Festival Masterclass: How To Make an Award-Winning Poetry Film",
-          "cinema": "ICA",
-          "showtimes": [
-            "12:00"
-          ],
-          "ticketUrl": "https://www.ica.art/films/armenian-ff-masterclass"
-        },
-        {
-          "displayTitle": "The Muppet Christmas Carol",
-          "cinema": "Prince Charles Cinema",
-          "showtimes": [
-            "12:00",
-            "14:25",
-            "17:30"
-          ],
-          "ticketUrl": "https://princecharlescinema.com/film/13427144/the-muppet-christmas-carol"
-        },
-        {
-          "displayTitle": "Minotaur",
-          "cinema": "BFI Southbank",
-          "showtimes": [
-            "12:05",
-            "17:50"
-          ],
-          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=22DBA8A8-6138-47B5-BCED-A13DC34E735A&BOparam::WScontent::loadArticle::context_id=149C9992-3708-4963-8476-9365A2EA3563"
-        },
-        {
-          "displayTitle": "I See Buildings Fall Like Lightning",
-          "cinema": "BFI Southbank",
-          "showtimes": [
-            "12:10",
-            "15:10",
-            "18:20"
-          ],
-          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=FD2CCE4E-390A-44B8-9256-059F70E66BC9&BOparam::WScontent::loadArticle::context_id=C716ED93-5ABB-4E24-A969-DBD1BF87D414"
-        },
-        {
-          "displayTitle": "My Wife Cries",
-          "cinema": "ICA",
-          "showtimes": [
-            "12:10"
-          ],
-          "ticketUrl": "https://www.ica.art/films/off-circuit-my-wife-cries"
-        },
-        {
-          "displayTitle": "Ninotchka",
-          "cinema": "BFI Southbank",
-          "showtimes": [
-            "12:20"
-          ],
-          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=58428DA2-3819-4D43-96B2-85564EACEA27&BOparam::WScontent::loadArticle::context_id=B6DE90DD-1AD3-4E00-BFA0-4007484BBF4A"
-        },
-        {
-          "displayTitle": "To Hold a Mountain",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "13:45"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6735635.TcsSection_638"
-        },
-        {
-          "displayTitle": "Black Rain",
-          "cinema": "ICA",
-          "showtimes": [
-            "14:00"
-          ],
-          "ticketUrl": "https://www.ica.art/films/imamura-black-rain"
-        },
-        {
-          "displayTitle": "Fire Festival",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "14:00"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6600268.TcsSection_3060731"
-        },
-        {
-          "displayTitle": "UK PREMIERE Mirage + Q&A",
-          "cinema": "ICA",
-          "showtimes": [
-            "14:30"
-          ],
-          "ticketUrl": "https://www.ica.art/films/off-circuit-mirage"
-        },
-        {
-          "displayTitle": "The Last Days of Pompeii + intro by Professor Maria Wyke",
-          "cinema": "BFI Southbank",
-          "showtimes": [
-            "14:50"
-          ],
-          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=EB1E1918-38DB-4DDA-8A7D-2ABE57E6C8C1&BOparam::WScontent::loadArticle::context_id=01227C05-B82F-4A99-9E6F-C6ADEE2FD2C4"
-        },
-        {
-          "displayTitle": "Elf",
-          "cinema": "Prince Charles Cinema",
-          "showtimes": [
-            "14:50"
-          ],
-          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628040"
-        },
-        {
-          "displayTitle": "Maverick - The Epic Adventures of David Lean",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "15:00"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6511408.TcsSection_971"
-        },
-        {
-          "displayTitle": "The Lost Weekend",
-          "cinema": "BFI Southbank",
-          "showtimes": [
-            "15:15"
-          ],
-          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=CF23A4CA-F519-4722-BE48-D466186D4865&BOparam::WScontent::loadArticle::context_id=BCAF179E-4E74-4F3A-BE8B-1AE62F743DDF"
-        },
-        {
-          "displayTitle": "Filipinana",
-          "cinema": "BFI Southbank",
-          "showtimes": [
-            "15:20"
-          ],
-          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=B92EC0A9-AF49-4670-A35D-44CA86BA7650&BOparam::WScontent::loadArticle::context_id=9D57CA60-93B5-4048-8FF2-8EE2B478A665"
-        },
-        {
-          "displayTitle": "Mouchette",
-          "cinema": "Close-Up Cinema",
-          "showtimes": [
-            "16:00"
-          ],
-          "ticketUrl": "https://www.ticketsource.com/close-up-cinema/e-jlxymeb"
-        },
-        {
-          "displayTitle": "Hill of No Return",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "16:00"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6263750.TcsSection_638"
-        },
-        {
-          "displayTitle": "Aurora's Sunrise + Q&A",
-          "cinema": "ICA",
-          "showtimes": [
-            "16:30"
-          ],
-          "ticketUrl": "https://www.ica.art/films/armenian-ff-inna-sahakyan-special-aurora-s-sunrise-q-a"
-        },
-        {
-          "displayTitle": "Jauja + Introduction",
-          "cinema": "ICA",
-          "showtimes": [
-            "16:30"
-          ],
-          "ticketUrl": "https://www.ica.art/films/nfts-sublime-encounter-jauja"
-        },
         {
           "displayTitle": "You Can See Everything",
           "cinema": "The Garden Cinema",
@@ -863,6 +20,31 @@
             "17:15"
           ],
           "ticketUrl": "https://princecharlescinema.com/film/30454934/the-holdovers"
+        },
+        {
+          "displayTitle": "I See Buildings Fall Like Lightning",
+          "cinema": "The Garden Cinema",
+          "showtimes": [
+            "17:15",
+            "20:00"
+          ],
+          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6395558.TcsSection_971"
+        },
+        {
+          "displayTitle": "The Muppet Christmas Carol",
+          "cinema": "Prince Charles Cinema",
+          "showtimes": [
+            "17:30"
+          ],
+          "ticketUrl": "https://princecharlescinema.com/film/13427144/the-muppet-christmas-carol"
+        },
+        {
+          "displayTitle": "Minotaur",
+          "cinema": "BFI Southbank",
+          "showtimes": [
+            "17:50"
+          ],
+          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=22DBA8A8-6138-47B5-BCED-A13DC34E735A&BOparam::WScontent::loadArticle::context_id=C357E557-7BAD-421A-846B-74D83632364E"
         },
         {
           "displayTitle": "Coupling: The Reunion",
@@ -887,6 +69,14 @@
             "18:10"
           ],
           "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=1B91114B-0CC6-45F7-A963-99A1463188AA&BOparam::WScontent::loadArticle::context_id=F314A351-3D82-49CF-8F01-DE84B85B2F65"
+        },
+        {
+          "displayTitle": "I See Buildings Fall Like Lightning",
+          "cinema": "BFI Southbank",
+          "showtimes": [
+            "18:20"
+          ],
+          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=FD2CCE4E-390A-44B8-9256-059F70E66BC9&BOparam::WScontent::loadArticle::context_id=38A64DA9-07FA-48C6-96C4-EEAE2AF1BE2F"
         },
         {
           "displayTitle": "A Ribbon of Film | \u053f\u057f\u0578\u0580 \u0574\u0568 \u0565\u0580\u056b\u0566: Western Armenian Film Programme",
@@ -1084,7 +274,8 @@
           "displayTitle": "I See Buildings Fall Like Lightning",
           "cinema": "BFI Southbank",
           "showtimes": [
-            "18:05"
+            "18:05",
+            "20:45"
           ],
           "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=FD2CCE4E-390A-44B8-9256-059F70E66BC9&BOparam::WScontent::loadArticle::context_id=31701532-099E-4057-AF54-4CD9B2E0BF62"
         },
@@ -1223,6 +414,25 @@
           "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6735792.TcsSection_971"
         },
         {
+          "displayTitle": "I See Buildings Fall Like Lightning",
+          "cinema": "BFI Southbank",
+          "showtimes": [
+            "14:30",
+            "18:10",
+            "20:35"
+          ],
+          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=FD2CCE4E-390A-44B8-9256-059F70E66BC9&BOparam::WScontent::loadArticle::context_id=C72DF667-FCAC-4054-BDB7-9851630819E2"
+        },
+        {
+          "displayTitle": "Filipinana",
+          "cinema": "BFI Southbank",
+          "showtimes": [
+            "14:40",
+            "18:05"
+          ],
+          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=B92EC0A9-AF49-4670-A35D-44CA86BA7650&BOparam::WScontent::loadArticle::context_id=0B8ECBE5-E2D3-408D-AD47-C643FFC5BED3"
+        },
+        {
           "displayTitle": "You Can See Everything",
           "cinema": "ICA",
           "showtimes": [
@@ -1297,12 +507,28 @@
           "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628052"
         },
         {
+          "displayTitle": "TV Preview: Doctor Foster: The Final Series Episode 1 + Q&A with cast and creatives",
+          "cinema": "BFI Southbank",
+          "showtimes": [
+            "18:15"
+          ],
+          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=864E318A-00C0-42C8-A5B3-142C0D4308D9&BOparam::WScontent::loadArticle::context_id=F39224DE-9105-4756-B16B-C0F1003C7A3D"
+        },
+        {
           "displayTitle": "Home Alone",
           "cinema": "Prince Charles Cinema",
           "showtimes": [
             "18:15"
           ],
           "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628053"
+        },
+        {
+          "displayTitle": "Disco!",
+          "cinema": "BFI Southbank",
+          "showtimes": [
+            "18:20"
+          ],
+          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=55782470-73AB-427B-B230-80CF61D602F3&BOparam::WScontent::loadArticle::context_id=DEFBBF31-8811-46B5-9494-E2911B7DFACF"
         },
         {
           "displayTitle": "The Eel",
@@ -1313,7 +539,7 @@
           "ticketUrl": "https://www.ica.art/films/imamura-the-eel"
         },
         {
-          "displayTitle": "UK PREMIERE Mirage + Q&A",
+          "displayTitle": "UK PREMIERE Mirage",
           "cinema": "ICA",
           "showtimes": [
             "18:30"
@@ -1337,6 +563,14 @@
           "ticketUrl": "https://www.ticketsource.com/close-up-cinema/e-gmajokr"
         },
         {
+          "displayTitle": "Minotaur",
+          "cinema": "BFI Southbank",
+          "showtimes": [
+            "20:20"
+          ],
+          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=22DBA8A8-6138-47B5-BCED-A13DC34E735A&BOparam::WScontent::loadArticle::context_id=2632E68A-4B15-42F8-A80F-F43B609A7897"
+        },
+        {
           "displayTitle": "Minotaur + My Skin, Luminous",
           "cinema": "ICA",
           "showtimes": [
@@ -1351,6 +585,22 @@
             "20:30"
           ],
           "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6401410.TcsSection_638"
+        },
+        {
+          "displayTitle": "The Front Page",
+          "cinema": "BFI Southbank",
+          "showtimes": [
+            "20:40"
+          ],
+          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=0AE54A82-83C7-47E4-A33D-F481E937ACB6&BOparam::WScontent::loadArticle::context_id=B2236786-EB8F-41A0-B916-36C15F8EDC53"
+        },
+        {
+          "displayTitle": "Winter Light",
+          "cinema": "BFI Southbank",
+          "showtimes": [
+            "20:45"
+          ],
+          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=B57C7476-D394-41DE-A249-373BC053020C&BOparam::WScontent::loadArticle::context_id=1DB2017F-2713-4FDF-BAB2-E74F82CC589F"
         },
         {
           "displayTitle": "Home Alone 2 : Lost in New York",
@@ -1389,6 +639,14 @@
             "11:30"
           ],
           "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628893"
+        },
+        {
+          "displayTitle": "Minotaur",
+          "cinema": "BFI Southbank",
+          "showtimes": [
+            "12:00"
+          ],
+          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=22DBA8A8-6138-47B5-BCED-A13DC34E735A&BOparam::WScontent::loadArticle::context_id=BAE5627B-8706-4C4B-A4B1-B8F36B5DAEC6"
         },
         {
           "displayTitle": "Your Name [Kimi no Na wa.]",
@@ -1464,6 +722,16 @@
           "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628065"
         },
         {
+          "displayTitle": "I See Buildings Fall Like Lightning",
+          "cinema": "BFI Southbank",
+          "showtimes": [
+            "14:40",
+            "18:15",
+            "20:40"
+          ],
+          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=FD2CCE4E-390A-44B8-9256-059F70E66BC9&BOparam::WScontent::loadArticle::context_id=E9525A18-3E3A-45BE-B9F7-E77F789A3EDD"
+        },
+        {
           "displayTitle": "The Uninvited",
           "cinema": "The Garden Cinema",
           "showtimes": [
@@ -1480,7 +748,7 @@
           "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6735826.TcsSection_3060731"
         },
         {
-          "displayTitle": "UK PREMIERE Mirage + Q&A",
+          "displayTitle": "UK PREMIERE Mirage",
           "cinema": "ICA",
           "showtimes": [
             "16:30"
@@ -1520,12 +788,36 @@
           "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628019"
         },
         {
+          "displayTitle": "Preview: Club Kid + Q&A with director Jordan Firstman",
+          "cinema": "BFI Southbank",
+          "showtimes": [
+            "18:00"
+          ],
+          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=6EA95430-6992-44C8-92D7-D1D24CD7677D&BOparam::WScontent::loadArticle::context_id=94032F40-ED26-4A12-BE47-89B7B4B0742D"
+        },
+        {
           "displayTitle": "The Shop Around the Corner",
           "cinema": "Prince Charles Cinema",
           "showtimes": [
             "18:00"
           ],
-          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628064"
+          "ticketUrl": "https://princecharlescinema.com/film/3811049/the-shop-around-the-corner"
+        },
+        {
+          "displayTitle": "The Ice Storm + intro by videographer and writer Maha Al-Badrawi",
+          "cinema": "BFI Southbank",
+          "showtimes": [
+            "18:10"
+          ],
+          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=5FE9FBF8-E47C-4D35-A147-CC5C7198678A&BOparam::WScontent::loadArticle::context_id=6C2AB756-63D6-4C57-9D88-096F5BB8E0D1"
+        },
+        {
+          "displayTitle": "UK Premiere of 4K Restoration: The Burning Cross + intro",
+          "cinema": "BFI Southbank",
+          "showtimes": [
+            "18:20"
+          ],
+          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=CD64C4FD-303A-438F-93CC-469A0E49471C&BOparam::WScontent::loadArticle::context_id=6F84968A-301A-4D1A-B646-6C66785D7052"
         },
         {
           "displayTitle": "UK PREMIERE For The Plasma",
@@ -1560,6 +852,14 @@
           "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628063"
         },
         {
+          "displayTitle": "Ken Russell\u2019s The Devils",
+          "cinema": "BFI Southbank",
+          "showtimes": [
+            "20:35"
+          ],
+          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=F47D6B06-93F7-4022-82B6-330619510A56&BOparam::WScontent::loadArticle::context_id=AA5D7984-7257-4A86-ACA8-9523241EEC06"
+        },
+        {
           "displayTitle": "Le Pont du Nord",
           "cinema": "ICA",
           "showtimes": [
@@ -1576,12 +876,28 @@
           "ticketUrl": "https://www.ica.art/films/lost-banned-reclaimed-the-night-of-counting-the-years"
         },
         {
+          "displayTitle": "Sabrina",
+          "cinema": "BFI Southbank",
+          "showtimes": [
+            "20:45"
+          ],
+          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=5C942564-6F7E-434A-BD14-80E38F8239B6&BOparam::WScontent::loadArticle::context_id=3E42FC4E-B955-49EF-8815-CF1C3A844559"
+        },
+        {
           "displayTitle": "The Holdovers",
           "cinema": "Prince Charles Cinema",
           "showtimes": [
             "20:45"
           ],
           "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628062"
+        },
+        {
+          "displayTitle": "American Doctor",
+          "cinema": "BFI Southbank",
+          "showtimes": [
+            "21:00"
+          ],
+          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=E30E9756-3686-49D4-AF54-7DC0F198FD3D&BOparam::WScontent::loadArticle::context_id=54A3C243-36D8-49EA-9583-05646DEC1FF7"
         }
       ]
     },
@@ -1622,6 +938,15 @@
           "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6735874.TcsSection_638"
         },
         {
+          "displayTitle": "Filipinana",
+          "cinema": "BFI Southbank",
+          "showtimes": [
+            "12:30",
+            "18:15"
+          ],
+          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=B92EC0A9-AF49-4670-A35D-44CA86BA7650&BOparam::WScontent::loadArticle::context_id=D6A652F3-CF93-40F2-9D46-0132E3BE12AA"
+        },
+        {
           "displayTitle": "The Nightmare Before Christmas",
           "cinema": "Prince Charles Cinema",
           "showtimes": [
@@ -1652,6 +977,24 @@
             "14:00"
           ],
           "ticketUrl": "https://www.ica.art/films/off-circuit-everything-else-is-noise"
+        },
+        {
+          "displayTitle": "The Gold Rush",
+          "cinema": "BFI Southbank",
+          "showtimes": [
+            "14:30"
+          ],
+          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=93E70C4E-4A1A-4927-BF23-5CA1B5D4A13B&BOparam::WScontent::loadArticle::context_id=2ED0D7B8-BC73-4DD0-9449-5E693E3F3D9F"
+        },
+        {
+          "displayTitle": "I See Buildings Fall Like Lightning",
+          "cinema": "BFI Southbank",
+          "showtimes": [
+            "14:40",
+            "18:10",
+            "20:50"
+          ],
+          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=FD2CCE4E-390A-44B8-9256-059F70E66BC9&BOparam::WScontent::loadArticle::context_id=60808EBA-D253-4978-9BD0-C11C4744054F"
         },
         {
           "displayTitle": "Meet Me in St. Louis",
@@ -1712,12 +1055,28 @@
           "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628068"
         },
         {
+          "displayTitle": "TV Preview: Maya + Q&A with Daisy Haggard, Bella Ramsey, Tobias Menzies and Sarah Hammond",
+          "cinema": "BFI Southbank",
+          "showtimes": [
+            "18:00"
+          ],
+          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=869C25AE-82FF-401E-AB72-7CBBEEDDD0DD&BOparam::WScontent::loadArticle::context_id=8A232B52-5DE0-43C6-B911-7AACC9526A13"
+        },
+        {
           "displayTitle": "The Christmas Ghost Stories of John Bowen + intro and Q&A",
           "cinema": "The Garden Cinema",
           "showtimes": [
             "18:00"
           ],
           "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_5938804.TcsSection_638"
+        },
+        {
+          "displayTitle": "TCB: The Toni Cade Bambara School of Organizing + Q&A with Monica Henriquez and Louis Massiah",
+          "cinema": "BFI Southbank",
+          "showtimes": [
+            "18:05"
+          ],
+          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=F8B6EAE8-5E05-4261-B058-EED5FDB51231&BOparam::WScontent::loadArticle::context_id=71DCE229-A8EC-43EF-9342-3E42DB79C9F6"
         },
         {
           "displayTitle": "Dr. Akagi",
@@ -1728,7 +1087,7 @@
           "ticketUrl": "https://www.ica.art/films/imamura-dr-akagi"
         },
         {
-          "displayTitle": "UK PREMIERE Mirage + Q&A",
+          "displayTitle": "UK PREMIERE Mirage",
           "cinema": "ICA",
           "showtimes": [
             "18:30"
@@ -1750,6 +1109,14 @@
             "20:15"
           ],
           "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6735884.TcsSection_971"
+        },
+        {
+          "displayTitle": "Minotaur",
+          "cinema": "BFI Southbank",
+          "showtimes": [
+            "20:20"
+          ],
+          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=22DBA8A8-6138-47B5-BCED-A13DC34E735A&BOparam::WScontent::loadArticle::context_id=548E02DC-D76A-497D-B4FA-BB0D0780A690"
         },
         {
           "displayTitle": "Fauna",
@@ -1776,6 +1143,14 @@
           "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628070"
         },
         {
+          "displayTitle": "The Emperor Waltz",
+          "cinema": "BFI Southbank",
+          "showtimes": [
+            "20:40"
+          ],
+          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=C5D88A21-3826-4DEC-BD5C-D45562C30A3E&BOparam::WScontent::loadArticle::context_id=1D4ECEC3-48DD-46B4-B714-B4D4BDC6173D"
+        },
+        {
           "displayTitle": "Raise the Red Lantern",
           "cinema": "The Garden Cinema",
           "showtimes": [
@@ -1784,12 +1159,334 @@
           "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6735876.TcsSection_638"
         },
         {
+          "displayTitle": "You, the Living",
+          "cinema": "BFI Southbank",
+          "showtimes": [
+            "20:50"
+          ],
+          "ticketUrl": "https://whatson.bfi.org.uk/Online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=96D13C24-8771-49BF-816B-A558BF6A7114&BOparam::WScontent::loadArticle::context_id=282D8987-17F7-4D66-8219-06060CD507DE"
+        },
+        {
           "displayTitle": "Minotaur",
           "cinema": "ICA",
           "showtimes": [
             "20:50"
           ],
           "ticketUrl": "https://www.ica.art/films/minotaur"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "label": "Friday",
+      "films": [
+        {
+          "displayTitle": "Wild Horse Nine",
+          "cinema": "The Garden Cinema",
+          "showtimes": [
+            "10:30"
+          ],
+          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6742618.TcsSection_3060731"
+        },
+        {
+          "displayTitle": "Tokyo Godfathers",
+          "cinema": "Prince Charles Cinema",
+          "showtimes": [
+            "12:30"
+          ],
+          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628073"
+        },
+        {
+          "displayTitle": "The Muppet Christmas Carol",
+          "cinema": "Prince Charles Cinema",
+          "showtimes": [
+            "12:45",
+            "18:00"
+          ],
+          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628072"
+        },
+        {
+          "displayTitle": "The Holdovers",
+          "cinema": "Prince Charles Cinema",
+          "showtimes": [
+            "14:45"
+          ],
+          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628074"
+        },
+        {
+          "displayTitle": "It's A Wonderful Life",
+          "cinema": "Prince Charles Cinema",
+          "showtimes": [
+            "15:00",
+            "17:45"
+          ],
+          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628076"
+        },
+        {
+          "displayTitle": "M\u0101rama",
+          "cinema": "The Garden Cinema",
+          "showtimes": [
+            "15:00"
+          ],
+          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6511781.TcsSection_638"
+        },
+        {
+          "displayTitle": "Magellan",
+          "cinema": "The Garden Cinema",
+          "showtimes": [
+            "15:15"
+          ],
+          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6543218.TcsSection_971"
+        },
+        {
+          "displayTitle": "Persona",
+          "cinema": "ICA",
+          "showtimes": [
+            "16:00"
+          ],
+          "ticketUrl": "https://www.ica.art/films/persona"
+        },
+        {
+          "displayTitle": "An Eye for an Eye",
+          "cinema": "The Garden Cinema",
+          "showtimes": [
+            "16:00"
+          ],
+          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6459198.TcsSection_3060731"
+        },
+        {
+          "displayTitle": "It's a Wonderful Life",
+          "cinema": "The Garden Cinema",
+          "showtimes": [
+            "17:15"
+          ],
+          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6511360.TcsSection_638"
+        },
+        {
+          "displayTitle": "UK PREMIERE Recherche M\u00e9d\u00e9e + Q&A",
+          "cinema": "ICA",
+          "showtimes": [
+            "18:30"
+          ],
+          "ticketUrl": "https://www.ica.art/films/off-circuit-recherche-medee"
+        },
+        {
+          "displayTitle": "Persona",
+          "cinema": "The Garden Cinema",
+          "showtimes": [
+            "18:30"
+          ],
+          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6444940.TcsSection_971"
+        },
+        {
+          "displayTitle": "Shadows of Forgotten Ancestors",
+          "cinema": "Close-Up Cinema",
+          "showtimes": [
+            "20:00"
+          ],
+          "ticketUrl": "https://www.ticketsource.com/close-up-cinema/e-qbexkpv"
+        },
+        {
+          "displayTitle": "Julien Donkey-Boy + Discussion with Harmony Korine",
+          "cinema": "The Garden Cinema",
+          "showtimes": [
+            "20:00"
+          ],
+          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6457176.TcsSection_638"
+        },
+        {
+          "displayTitle": "Love Actually",
+          "cinema": "Prince Charles Cinema",
+          "showtimes": [
+            "20:30"
+          ],
+          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628077"
+        },
+        {
+          "displayTitle": "Die Hard [is a Christmas Movie]",
+          "cinema": "Prince Charles Cinema",
+          "showtimes": [
+            "20:45"
+          ],
+          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31627521"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "label": "Saturday",
+      "films": [
+        {
+          "displayTitle": "Miracle on 34th Street (1994)",
+          "cinema": "The Garden Cinema",
+          "showtimes": [
+            "11:00"
+          ],
+          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6547870.TcsSection_3060731"
+        },
+        {
+          "displayTitle": "The Muppet Christmas Carol",
+          "cinema": "Prince Charles Cinema",
+          "showtimes": [
+            "11:45",
+            "14:45",
+            "17:40",
+            "20:35"
+          ],
+          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628081"
+        },
+        {
+          "displayTitle": "It's A Wonderful Life",
+          "cinema": "Prince Charles Cinema",
+          "showtimes": [
+            "12:00",
+            "17:20"
+          ],
+          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628111"
+        },
+        {
+          "displayTitle": "Husbands",
+          "cinema": "ICA",
+          "showtimes": [
+            "13:30"
+          ],
+          "ticketUrl": "https://www.ica.art/films/stevenin-husbands"
+        },
+        {
+          "displayTitle": "Persona",
+          "cinema": "The Garden Cinema",
+          "showtimes": [
+            "13:30"
+          ],
+          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6444942.TcsSection_638"
+        },
+        {
+          "displayTitle": "Persona",
+          "cinema": "ICA",
+          "showtimes": [
+            "14:00"
+          ],
+          "ticketUrl": "https://www.ica.art/films/persona"
+        },
+        {
+          "displayTitle": "Elf",
+          "cinema": "Prince Charles Cinema",
+          "showtimes": [
+            "15:00"
+          ],
+          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628089"
+        },
+        {
+          "displayTitle": "Magellan",
+          "cinema": "The Garden Cinema",
+          "showtimes": [
+            "15:15"
+          ],
+          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6543220.TcsSection_971"
+        },
+        {
+          "displayTitle": "Masculin F\u00e9minin",
+          "cinema": "Close-Up Cinema",
+          "showtimes": [
+            "15:30"
+          ],
+          "ticketUrl": "https://www.ticketsource.com/close-up-cinema/e-ymqbovo"
+        },
+        {
+          "displayTitle": "The Dull Ice Flower [UK Premiere]",
+          "cinema": "The Garden Cinema",
+          "showtimes": [
+            "15:30"
+          ],
+          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6496104.TcsSection_638"
+        },
+        {
+          "displayTitle": "UK PREMIERE Recherche M\u00e9d\u00e9e + Q&A",
+          "cinema": "ICA",
+          "showtimes": [
+            "16:00"
+          ],
+          "ticketUrl": "https://www.ica.art/films/off-circuit-recherche-medee"
+        },
+        {
+          "displayTitle": "Double Messieurs",
+          "cinema": "ICA",
+          "showtimes": [
+            "16:30"
+          ],
+          "ticketUrl": "https://www.ica.art/films/stevenin-double-messieurs"
+        },
+        {
+          "displayTitle": "Mandala of Mr. O",
+          "cinema": "Close-Up Cinema",
+          "showtimes": [
+            "17:30"
+          ],
+          "ticketUrl": "https://www.ticketsource.com/close-up-cinema/t-oezrzmg"
+        },
+        {
+          "displayTitle": "M\u0101rama",
+          "cinema": "The Garden Cinema",
+          "showtimes": [
+            "17:45"
+          ],
+          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6511783.TcsSection_638"
+        },
+        {
+          "displayTitle": "Carol",
+          "cinema": "The Garden Cinema",
+          "showtimes": [
+            "18:00"
+          ],
+          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6652039.TcsSection_3060731"
+        },
+        {
+          "displayTitle": "The Fall of Otrar + Introduction",
+          "cinema": "ICA",
+          "showtimes": [
+            "19:00"
+          ],
+          "ticketUrl": "https://www.ica.art/films/lost-banned-reclaimed-the-fall-of-otrar-intro"
+        },
+        {
+          "displayTitle": "It's a Wonderful Life",
+          "cinema": "The Garden Cinema",
+          "showtimes": [
+            "20:00"
+          ],
+          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6511362.TcsSection_638"
+        },
+        {
+          "displayTitle": "Home Alone",
+          "cinema": "Prince Charles Cinema",
+          "showtimes": [
+            "20:20"
+          ],
+          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628086"
+        },
+        {
+          "displayTitle": "Moonlit Winter",
+          "cinema": "The Garden Cinema",
+          "showtimes": [
+            "20:30"
+          ],
+          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6695747.TcsSection_3060731"
+        },
+        {
+          "displayTitle": "Christmas Pyjama Party",
+          "cinema": "Prince Charles Cinema",
+          "showtimes": [
+            "23:00"
+          ],
+          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628497"
+        },
+        {
+          "displayTitle": "The Lord of the Rings Trilogy [Theatrical Editions]",
+          "cinema": "Prince Charles Cinema",
+          "showtimes": [
+            "23:30"
+          ],
+          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31627838"
         }
       ]
     }
