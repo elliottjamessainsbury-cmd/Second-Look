@@ -1,625 +1,10 @@
 {
-  "generatedAt": "2026-12-11T00:46:20+00:00",
+  "generatedAt": "2026-12-13T23:15:31+00:00",
   "days": [
-    {
-      "date": "2026-12-11",
-      "label": "Friday",
-      "films": [
-        {
-          "displayTitle": "Wild Horse Nine",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "10:30"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6742618.TcsSection_3060731"
-        },
-        {
-          "displayTitle": "UK PREMIERE Everything Else is Noise",
-          "cinema": "ICA",
-          "showtimes": [
-            "12:10"
-          ],
-          "ticketUrl": "https://www.ica.art/films/off-circuit-everything-else-is-noise"
-        },
-        {
-          "displayTitle": "Tokyo Godfathers",
-          "cinema": "Prince Charles Cinema",
-          "showtimes": [
-            "12:30"
-          ],
-          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628073/"
-        },
-        {
-          "displayTitle": "Maverick - The Epic Adventures of David Lean",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "12:30"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6783635.TcsSection_971"
-        },
-        {
-          "displayTitle": "Magellan",
-          "cinema": "ICA",
-          "showtimes": [
-            "12:45"
-          ],
-          "ticketUrl": "https://www.ica.art/films/magellan"
-        },
-        {
-          "displayTitle": "The Muppet Christmas Carol",
-          "cinema": "Prince Charles Cinema",
-          "showtimes": [
-            "12:45",
-            "18:00"
-          ],
-          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628072/"
-        },
-        {
-          "displayTitle": "Minotaur",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "12:55"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6783637.TcsSection_3060731"
-        },
-        {
-          "displayTitle": "Persona",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "13:10",
-            "18:30"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6783633.TcsSection_638"
-        },
-        {
-          "displayTitle": "UK PREMIERE Mirage",
-          "cinema": "ICA",
-          "showtimes": [
-            "14:00"
-          ],
-          "ticketUrl": "https://www.ica.art/films/off-circuit-mirage"
-        },
-        {
-          "displayTitle": "The Holdovers",
-          "cinema": "Prince Charles Cinema",
-          "showtimes": [
-            "14:45"
-          ],
-          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628074/"
-        },
-        {
-          "displayTitle": "It's A Wonderful Life",
-          "cinema": "Prince Charles Cinema",
-          "showtimes": [
-            "15:00",
-            "17:45"
-          ],
-          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628076/"
-        },
-        {
-          "displayTitle": "M\u0101rama",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "15:00"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6511781.TcsSection_638"
-        },
-        {
-          "displayTitle": "Magellan",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "15:15"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6543218.TcsSection_971"
-        },
-        {
-          "displayTitle": "Persona",
-          "cinema": "ICA",
-          "showtimes": [
-            "16:00"
-          ],
-          "ticketUrl": "https://www.ica.art/films/persona"
-        },
-        {
-          "displayTitle": "An Eye for an Eye",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "16:00"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6459198.TcsSection_3060731"
-        },
-        {
-          "displayTitle": "It's a Wonderful Life",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "17:15"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6511360.TcsSection_638"
-        },
-        {
-          "displayTitle": "La Bola Negra",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "17:55"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6783639.TcsSection_3060731"
-        },
-        {
-          "displayTitle": "UK PREMIERE Recherche M\u00e9d\u00e9e + Q&A",
-          "cinema": "ICA",
-          "showtimes": [
-            "18:30"
-          ],
-          "ticketUrl": "https://www.ica.art/films/off-circuit-recherche-medee"
-        },
-        {
-          "displayTitle": "You Can See Everything",
-          "cinema": "ICA",
-          "showtimes": [
-            "19:00"
-          ],
-          "ticketUrl": "https://www.ica.art/films/you-can-see-everything"
-        },
-        {
-          "displayTitle": "Julien Donkey-Boy + Discussion with Harmony Korine",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "20:00"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6457176.TcsSection_638"
-        },
-        {
-          "displayTitle": "Love Actually",
-          "cinema": "Prince Charles Cinema",
-          "showtimes": [
-            "20:30"
-          ],
-          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628077/"
-        },
-        {
-          "displayTitle": "I See Buildings Fall Like Lightning",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "20:30"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6783643.TcsSection_971"
-        },
-        {
-          "displayTitle": "My Wife Cries",
-          "cinema": "ICA",
-          "showtimes": [
-            "20:45"
-          ],
-          "ticketUrl": "https://www.ica.art/films/off-circuit-my-wife-cries"
-        },
-        {
-          "displayTitle": "Die Hard [is a Christmas Movie]",
-          "cinema": "Prince Charles Cinema",
-          "showtimes": [
-            "20:45"
-          ],
-          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31627521/"
-        },
-        {
-          "displayTitle": "Fatherland",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "21:00"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6783641.TcsSection_3060731"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "label": "Saturday",
-      "films": [
-        {
-          "displayTitle": "Miracle on 34th Street (1994)",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "11:00"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6547870.TcsSection_3060731"
-        },
-        {
-          "displayTitle": "The Muppet Christmas Carol",
-          "cinema": "Prince Charles Cinema",
-          "showtimes": [
-            "11:45",
-            "14:45",
-            "17:40",
-            "20:35"
-          ],
-          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628081/"
-        },
-        {
-          "displayTitle": "It's A Wonderful Life",
-          "cinema": "Prince Charles Cinema",
-          "showtimes": [
-            "12:00",
-            "17:20"
-          ],
-          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628111/"
-        },
-        {
-          "displayTitle": "UK PREMIERE Mirage",
-          "cinema": "ICA",
-          "showtimes": [
-            "12:10"
-          ],
-          "ticketUrl": "https://www.ica.art/films/off-circuit-mirage"
-        },
-        {
-          "displayTitle": "Naza",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "13:00"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6783681.TcsSection_971"
-        },
-        {
-          "displayTitle": "Husbands",
-          "cinema": "ICA",
-          "showtimes": [
-            "13:30"
-          ],
-          "ticketUrl": "https://www.ica.art/films/stevenin-husbands"
-        },
-        {
-          "displayTitle": "Persona",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "13:30"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6444942.TcsSection_638"
-        },
-        {
-          "displayTitle": "I See Buildings Fall Like Lightning",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "13:50"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6783679.TcsSection_3060731"
-        },
-        {
-          "displayTitle": "Persona",
-          "cinema": "ICA",
-          "showtimes": [
-            "14:00"
-          ],
-          "ticketUrl": "https://www.ica.art/films/persona"
-        },
-        {
-          "displayTitle": "Elf",
-          "cinema": "Prince Charles Cinema",
-          "showtimes": [
-            "15:00"
-          ],
-          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628089/"
-        },
-        {
-          "displayTitle": "Magellan",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "15:15"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6543220.TcsSection_971"
-        },
-        {
-          "displayTitle": "The Dull Ice Flower [UK Premiere]",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "15:30"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6496104.TcsSection_638"
-        },
-        {
-          "displayTitle": "UK PREMIERE Recherche M\u00e9d\u00e9e + Q&A",
-          "cinema": "ICA",
-          "showtimes": [
-            "16:00"
-          ],
-          "ticketUrl": "https://www.ica.art/films/off-circuit-recherche-medee"
-        },
-        {
-          "displayTitle": "Double Messieurs",
-          "cinema": "ICA",
-          "showtimes": [
-            "16:30"
-          ],
-          "ticketUrl": "https://www.ica.art/films/stevenin-double-messieurs"
-        },
-        {
-          "displayTitle": "M\u0101rama",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "17:45"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6511783.TcsSection_638"
-        },
-        {
-          "displayTitle": "Carol",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "18:00"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6652039.TcsSection_3060731"
-        },
-        {
-          "displayTitle": "Fatherland",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "18:25"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6783675.TcsSection_971"
-        },
-        {
-          "displayTitle": "The Fall of Otrar + Introduction",
-          "cinema": "ICA",
-          "showtimes": [
-            "19:00"
-          ],
-          "ticketUrl": "https://www.ica.art/films/lost-banned-reclaimed-the-fall-of-otrar-intro"
-        },
-        {
-          "displayTitle": "You Can See Everything",
-          "cinema": "ICA",
-          "showtimes": [
-            "19:00"
-          ],
-          "ticketUrl": "https://www.ica.art/films/you-can-see-everything"
-        },
-        {
-          "displayTitle": "It's a Wonderful Life",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "20:00"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6511362.TcsSection_638"
-        },
-        {
-          "displayTitle": "La Bola Negra",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "20:15"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6444944.TcsSection_971"
-        },
-        {
-          "displayTitle": "Home Alone",
-          "cinema": "Prince Charles Cinema",
-          "showtimes": [
-            "20:20"
-          ],
-          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628086/"
-        },
-        {
-          "displayTitle": "Moonlit Winter",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "20:30"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6695747.TcsSection_3060731"
-        },
-        {
-          "displayTitle": "Christmas Pyjama Party",
-          "cinema": "Prince Charles Cinema",
-          "showtimes": [
-            "23:00"
-          ],
-          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628497/"
-        },
-        {
-          "displayTitle": "The Lord of the Rings Trilogy [Theatrical Editions]",
-          "cinema": "Prince Charles Cinema",
-          "showtimes": [
-            "23:30"
-          ],
-          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31627838/"
-        }
-      ]
-    },
     {
       "date": "2026-12-13",
       "label": "Sunday",
-      "films": [
-        {
-          "displayTitle": "Miracle on 34th Street (1994)",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "11:00"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6547875.TcsSection_3060731"
-        },
-        {
-          "displayTitle": "The Muppet Christmas Carol",
-          "cinema": "Prince Charles Cinema",
-          "showtimes": [
-            "11:30",
-            "14:15",
-            "17:10"
-          ],
-          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628094/"
-        },
-        {
-          "displayTitle": "Home Alone",
-          "cinema": "Prince Charles Cinema",
-          "showtimes": [
-            "11:55"
-          ],
-          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628110/"
-        },
-        {
-          "displayTitle": "Naza",
-          "cinema": "ICA",
-          "showtimes": [
-            "12:10"
-          ],
-          "ticketUrl": "https://www.ica.art/films/naza"
-        },
-        {
-          "displayTitle": "UK PREMIERE Everything Else is Noise",
-          "cinema": "ICA",
-          "showtimes": [
-            "12:10"
-          ],
-          "ticketUrl": "https://www.ica.art/films/off-circuit-everything-else-is-noise"
-        },
-        {
-          "displayTitle": "Minotaur",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "12:15"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6783757.TcsSection_971"
-        },
-        {
-          "displayTitle": "The Moon Has Risen",
-          "cinema": "ICA",
-          "showtimes": [
-            "14:00"
-          ],
-          "ticketUrl": "https://www.ica.art/films/imamura-the-moon-has-risen"
-        },
-        {
-          "displayTitle": "UK PREMIERE Recherche M\u00e9d\u00e9e + Q&A",
-          "cinema": "ICA",
-          "showtimes": [
-            "14:00"
-          ],
-          "ticketUrl": "https://www.ica.art/films/off-circuit-recherche-medee"
-        },
-        {
-          "displayTitle": "The Food Chain Fundraiser: It's a Wonderful Life",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "14:00"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6245969.TcsSection_638"
-        },
-        {
-          "displayTitle": "Ghost Town + Q&A",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "14:30"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6614934.TcsSection_3060731"
-        },
-        {
-          "displayTitle": "It's A Wonderful Life",
-          "cinema": "Prince Charles Cinema",
-          "showtimes": [
-            "14:35",
-            "17:30"
-          ],
-          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628096/"
-        },
-        {
-          "displayTitle": "Educating Rita",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "15:10"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6756898.TcsSection_971"
-        },
-        {
-          "displayTitle": "Persona",
-          "cinema": "ICA",
-          "showtimes": [
-            "16:00"
-          ],
-          "ticketUrl": "https://www.ica.art/films/persona"
-        },
-        {
-          "displayTitle": "Warm Water Under a Red Bridge",
-          "cinema": "ICA",
-          "showtimes": [
-            "16:00"
-          ],
-          "ticketUrl": "https://www.ica.art/films/imamura-warm-water-under-a-red-bridge"
-        },
-        {
-          "displayTitle": "White Gold: Elon Musk and the Race for Argentina's Lithium + Q&A",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "17:00"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6439738.TcsSection_638"
-        },
-        {
-          "displayTitle": "The Changeling",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "17:15"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6457462.TcsSection_3060731"
-        },
-        {
-          "displayTitle": "An Eye for an Eye",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "17:30"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6459200.TcsSection_971"
-        },
-        {
-          "displayTitle": "Magellan",
-          "cinema": "ICA",
-          "showtimes": [
-            "19:00"
-          ],
-          "ticketUrl": "https://www.ica.art/films/magellan"
-        },
-        {
-          "displayTitle": "You Can See Everything",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "19:05"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6784154.TcsSection_638"
-        },
-        {
-          "displayTitle": "Persona",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "19:25"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6783856.TcsSection_971"
-        },
-        {
-          "displayTitle": "M\u0101rama",
-          "cinema": "The Garden Cinema",
-          "showtimes": [
-            "19:45"
-          ],
-          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6511785.TcsSection_3060731"
-        },
-        {
-          "displayTitle": "UK PREMIERE Mirage",
-          "cinema": "ICA",
-          "showtimes": [
-            "20:00"
-          ],
-          "ticketUrl": "https://www.ica.art/films/off-circuit-mirage"
-        },
-        {
-          "displayTitle": "Love Actually",
-          "cinema": "Prince Charles Cinema",
-          "showtimes": [
-            "20:05"
-          ],
-          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628090/"
-        },
-        {
-          "displayTitle": "Die Hard [is a Christmas Movie]",
-          "cinema": "Prince Charles Cinema",
-          "showtimes": [
-            "20:20"
-          ],
-          "ticketUrl": "https://princecharlescinema.com/film/114222/die-hard-is-a-christmas-movie/"
-        }
-      ]
+      "films": []
     },
     {
       "date": "2026-12-14",
@@ -648,7 +33,7 @@
           "showtimes": [
             "13:45"
           ],
-          "ticketUrl": "https://princecharlescinema.com/film/31617587/the-odyssey-with-john-leguizamo-live-intro/"
+          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629045/"
         },
         {
           "displayTitle": "Love Actually",
@@ -656,7 +41,7 @@
           "showtimes": [
             "15:00"
           ],
-          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629044/"
+          "ticketUrl": "https://princecharlescinema.com/film/8654706/love-actually/"
         },
         {
           "displayTitle": "Taipei Story",
@@ -704,7 +89,7 @@
           "showtimes": [
             "17:45"
           ],
-          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628105/"
+          "ticketUrl": "https://princecharlescinema.com/film/13427144/the-muppet-christmas-carol/"
         },
         {
           "displayTitle": "La Bola Negra",
@@ -729,6 +114,14 @@
             "20:00"
           ],
           "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6358087.TcsSection_971"
+        },
+        {
+          "displayTitle": "",
+          "cinema": "Close-Up Cinema",
+          "showtimes": [
+            "20:15"
+          ],
+          "ticketUrl": "https://www.ticketsource.com/close-up-cinema/t-glzegaz"
         },
         {
           "displayTitle": "Die Hard [is a Christmas Movie]",
@@ -945,14 +338,6 @@
             "21:00"
           ],
           "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628117/"
-        },
-        {
-          "displayTitle": "Elf",
-          "cinema": "Prince Charles Cinema",
-          "showtimes": [
-            "23:10"
-          ],
-          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31629323/"
         }
       ]
     },
@@ -1281,6 +666,14 @@
           "ticketUrl": "https://princecharlescinema.com/film/13427144/the-muppet-christmas-carol/"
         },
         {
+          "displayTitle": "Masculin F\u00e9minin",
+          "cinema": "Close-Up Cinema",
+          "showtimes": [
+            "18:00"
+          ],
+          "ticketUrl": "https://www.ticketsource.com/close-up-cinema/e-ymqbovo"
+        },
+        {
           "displayTitle": "Disconnected",
           "cinema": "The Garden Cinema",
           "showtimes": [
@@ -1358,7 +751,297 @@
           "showtimes": [
             "20:45"
           ],
-          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31627230/"
+          "ticketUrl": "https://princecharlescinema.com/film/11246659/solve-along-a-murder-she-wrote/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "label": "Friday",
+      "films": [
+        {
+          "displayTitle": "It's a Wonderful Life",
+          "cinema": "The Garden Cinema",
+          "showtimes": [
+            "10:30"
+          ],
+          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6691838.TcsSection_3060731"
+        },
+        {
+          "displayTitle": "Home Alone",
+          "cinema": "Prince Charles Cinema",
+          "showtimes": [
+            "12:15"
+          ],
+          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628149/"
+        },
+        {
+          "displayTitle": "The Nightmare Before Christmas",
+          "cinema": "Prince Charles Cinema",
+          "showtimes": [
+            "12:35"
+          ],
+          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628148/"
+        },
+        {
+          "displayTitle": "Angel",
+          "cinema": "ICA",
+          "showtimes": [
+            "14:00"
+          ],
+          "ticketUrl": "https://www.ica.art/films/angel"
+        },
+        {
+          "displayTitle": "The Muppet Christmas Carol",
+          "cinema": "Prince Charles Cinema",
+          "showtimes": [
+            "14:45",
+            "17:45"
+          ],
+          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628147/"
+        },
+        {
+          "displayTitle": "It's A Wonderful Life",
+          "cinema": "Prince Charles Cinema",
+          "showtimes": [
+            "15:00",
+            "18:00"
+          ],
+          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628146/"
+        },
+        {
+          "displayTitle": "My Night at Maud's",
+          "cinema": "ICA",
+          "showtimes": [
+            "16:00"
+          ],
+          "ticketUrl": "https://www.ica.art/films/my-night-at-maud-s"
+        },
+        {
+          "displayTitle": "Once Upon a Time in Harlem",
+          "cinema": "The Garden Cinema",
+          "showtimes": [
+            "16:00"
+          ],
+          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6663366.TcsSection_971"
+        },
+        {
+          "displayTitle": "Nuisance Bear",
+          "cinema": "The Garden Cinema",
+          "showtimes": [
+            "18:15"
+          ],
+          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6646414.TcsSection_971"
+        },
+        {
+          "displayTitle": "Party Girl",
+          "cinema": "ICA",
+          "showtimes": [
+            "18:30"
+          ],
+          "ticketUrl": "https://www.ica.art/films/party-girl"
+        },
+        {
+          "displayTitle": "Kris Kringle Members' Mingle",
+          "cinema": "The Garden Cinema",
+          "showtimes": [
+            "19:00"
+          ],
+          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6690813.TcsSection_3067646"
+        },
+        {
+          "displayTitle": "Yi Yi",
+          "cinema": "Close-Up Cinema",
+          "showtimes": [
+            "20:00"
+          ],
+          "ticketUrl": "https://www.ticketsource.com/close-up-cinema/e-zxyjgaa"
+        },
+        {
+          "displayTitle": "London Film Week presents The Fabulous Time Machine (UK Premiere)",
+          "cinema": "The Garden Cinema",
+          "showtimes": [
+            "20:20"
+          ],
+          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6650452.TcsSection_638"
+        },
+        {
+          "displayTitle": "Nomad",
+          "cinema": "ICA",
+          "showtimes": [
+            "20:30"
+          ],
+          "ticketUrl": "https://www.ica.art/films/nomad"
+        },
+        {
+          "displayTitle": "Force Majeure",
+          "cinema": "The Garden Cinema",
+          "showtimes": [
+            "20:30"
+          ],
+          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6646084.TcsSection_3060731"
+        },
+        {
+          "displayTitle": "Die Hard [is a Christmas Movie]",
+          "cinema": "Prince Charles Cinema",
+          "showtimes": [
+            "20:35"
+          ],
+          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628151/"
+        },
+        {
+          "displayTitle": "Love Actually",
+          "cinema": "Prince Charles Cinema",
+          "showtimes": [
+            "20:55"
+          ],
+          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628152/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "label": "Saturday",
+      "films": [
+        {
+          "displayTitle": "The Muppet Christmas Carol",
+          "cinema": "The Garden Cinema",
+          "showtimes": [
+            "11:00"
+          ],
+          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6543316.TcsSection_3060731"
+        },
+        {
+          "displayTitle": "The Muppet Christmas Carol",
+          "cinema": "Prince Charles Cinema",
+          "showtimes": [
+            "11:45",
+            "14:45",
+            "17:45",
+            "20:45"
+          ],
+          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628153/"
+        },
+        {
+          "displayTitle": "It's A Wonderful Life",
+          "cinema": "Prince Charles Cinema",
+          "showtimes": [
+            "12:05",
+            "17:25"
+          ],
+          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628142/"
+        },
+        {
+          "displayTitle": "Nuisance Bear",
+          "cinema": "The Garden Cinema",
+          "showtimes": [
+            "12:45"
+          ],
+          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6646416.TcsSection_971"
+        },
+        {
+          "displayTitle": "Two-Lane Blacktop",
+          "cinema": "ICA",
+          "showtimes": [
+            "14:00"
+          ],
+          "ticketUrl": "https://www.ica.art/films/stevenin-two-lane-blacktop"
+        },
+        {
+          "displayTitle": "Shadows of Forgotten Ancestors",
+          "cinema": "Close-Up Cinema",
+          "showtimes": [
+            "14:30"
+          ],
+          "ticketUrl": "https://www.ticketsource.com/close-up-cinema/e-qbexkpv"
+        },
+        {
+          "displayTitle": "Once Upon a Time in Harlem",
+          "cinema": "The Garden Cinema",
+          "showtimes": [
+            "14:45"
+          ],
+          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6663368.TcsSection_971"
+        },
+        {
+          "displayTitle": "Home Alone",
+          "cinema": "Prince Charles Cinema",
+          "showtimes": [
+            "15:00"
+          ],
+          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628150/"
+        },
+        {
+          "displayTitle": "Army of Shadows",
+          "cinema": "The Garden Cinema",
+          "showtimes": [
+            "15:00"
+          ],
+          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6512194.TcsSection_638"
+        },
+        {
+          "displayTitle": "The Gospel According to Matthew",
+          "cinema": "Close-Up Cinema",
+          "showtimes": [
+            "16:30"
+          ],
+          "ticketUrl": "https://www.ticketsource.com/close-up-cinema/e-vjdboax"
+        },
+        {
+          "displayTitle": "UK PREMIERE Mischka",
+          "cinema": "ICA",
+          "showtimes": [
+            "16:30"
+          ],
+          "ticketUrl": "https://www.ica.art/films/stevenin-mischka"
+        },
+        {
+          "displayTitle": "London Film Week presents Young Female Playwright + Q&A (UK Premiere)",
+          "cinema": "The Garden Cinema",
+          "showtimes": [
+            "18:10"
+          ],
+          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6650544.TcsSection_3060731"
+        },
+        {
+          "displayTitle": "Millennium Mambo",
+          "cinema": "The Garden Cinema",
+          "showtimes": [
+            "18:15"
+          ],
+          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6695115.TcsSection_638"
+        },
+        {
+          "displayTitle": "Stranger Than Paradise",
+          "cinema": "Close-Up Cinema",
+          "showtimes": [
+            "20:15"
+          ],
+          "ticketUrl": "https://www.ticketsource.com/close-up-cinema/e-rvdqjkq"
+        },
+        {
+          "displayTitle": "Love Actually",
+          "cinema": "Prince Charles Cinema",
+          "showtimes": [
+            "20:20"
+          ],
+          "ticketUrl": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628157/"
+        },
+        {
+          "displayTitle": "London Film Week presents Days Ending in Y + Q&A (UK Premiere)",
+          "cinema": "The Garden Cinema",
+          "showtimes": [
+            "20:30"
+          ],
+          "ticketUrl": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6650532.TcsSection_3060731"
+        },
+        {
+          "displayTitle": "The Devils",
+          "cinema": "ICA",
+          "showtimes": [
+            "20:40"
+          ],
+          "ticketUrl": "https://www.ica.art/films/the-devils"
         }
       ]
     }
